@@ -18,8 +18,18 @@ This applies to UI we build and to replies.
   later") unless the behavior would surprise a user or cause data loss.
 - Labels and button text should be clear on their own. If they aren't, fix the
   label instead of adding a hint under it.
-- Only add helper text for: required formats (e.g. "MM/DD/YYYY"), irreversible
-  actions, safety or legal warnings, or behavior a user would not expect.
+- Don't spend screen space on explanations. When help is needed, put it in one
+  of these places, in this order of preference:
+  1. The help file or help page for the app.
+  2. A small info icon (i) next to the item, showing the text on hover
+     (desktop) and on tap (touch devices).
+- Visible helper text is allowed only for: required input formats (e.g.
+  "MM/DD/YYYY"), irreversible actions, and safety or legal warnings.
+- One-time notices (tips, "what's new", first-use guidance) must:
+  - Have a visible close button.
+  - Stay closed once dismissed, remembered per page and per user, so the same
+    user never sees it again on that page.
+  - Never block the page or cover controls.
 
 **In replies**
 - Answer the question. Skip preambles, recaps, and "just so you know" asides.
@@ -30,4 +40,5 @@ This applies to UI we build and to replies.
   Otherwise leave it out.
 
 **Test before adding any explanatory line:** would the user be confused, make a
-mistake, or lose data without it? If no, cut it.
+mistake, or lose data without it? If no, cut it. If yes, put it in the help
+file or behind an info icon before putting it on screen.
